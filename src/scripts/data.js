@@ -34,17 +34,20 @@ Designed the Monospaced visual identity, then built [Set](https://set.monospaced
 
 Created [Screen](https://screen.monospaced.com/), a tool for generating the Monospaced brand photo treatment, built as a consumer of Set.`,
     },
-    // "hackney-showroom": {
-    //   title: "Hackney Showroom",
-    //   date: "2026",
-    //   link: "https://hackneyshowroom.com",
-    //   image: {
-    //     width: 398,
-    //     height: 280,
-    //   },
-    //   video: true,
-    //   content: `Lorem ipsum dolor sit amet.`,
-    // },
+    "hackney-showroom": {
+      title: "Hackney Showroom",
+      date: "2026",
+      link: "https://hackneyshowroom.com",
+      image: {
+        width: 398,
+        height: 290,
+      },
+      video: true,
+      content: `
+Built and deployed an expressive, motion-heavy Astro site with bespoke navigation, using Claude Code throughout the build.
+
+Kept content in sync with the client’s Google Drive via MCP, wrote handoff documentation, and trained the maintainers.`,
+    },
     measured: {
       title: "Measured",
       date: "2020–2026",
