@@ -6,75 +6,293 @@
 [functions]
   included_files = ["netlify/functions/templates/**"]
 
+# scottboyle.uk is retired: every URL redirects permanently to its closest
+# equivalent on monospaced.com. The rules have no domain, so they apply to
+# every domain on this Netlify site alike (scottboyle.uk, scottboyle.co.uk
+# and their www forms), each in one hop. The project rules follow
+# src/scripts/data.js: one per slug, to the same slug in the archive.
+
 [[redirects]]
-  from = "http://www.scottboyle.uk/*"
-  to = "https://scottboyle.uk/:splat"
+  from = "/"
+  to = "https://monospaced.com/"
   status = 301
   force = true
 
 [[redirects]]
-  from = "http://scottboyle.uk/*"
-  to = "https://scottboyle.uk/:splat"
+  from = "/monospaced/"
+  to = "https://monospaced.com/archive/monospaced/"
   status = 301
   force = true
 
 [[redirects]]
-  from = "http://www.scottboyle.co.uk/*"
-  to = "https://scottboyle.uk/:splat"
+  from = "/hackney-showroom/"
+  to = "https://monospaced.com/archive/hackney-showroom/"
   status = 301
   force = true
 
 [[redirects]]
-  from = "http://scottboyle.co.uk/*"
-  to = "https://scottboyle.uk/:splat"
+  from = "/measured/"
+  to = "https://monospaced.com/archive/measured/"
   status = 301
   force = true
 
 [[redirects]]
-  from = "https://www.scottboyle.uk/*"
-  to = "https://scottboyle.uk/:splat"
+  from = "/dunnhumby/"
+  to = "https://monospaced.com/archive/dunnhumby/"
   status = 301
   force = true
 
 [[redirects]]
-  from = "https://www.scottboyle.co.uk/*"
-  to = "https://scottboyle.uk/:splat"
+  from = "/hilton/"
+  to = "https://monospaced.com/archive/hilton/"
   status = 301
   force = true
 
 [[redirects]]
-  from = "https://scottboyle.co.uk/*"
-  to = "https://scottboyle.uk/:splat"
+  from = "/mono-disco/"
+  to = "https://monospaced.com/archive/mono-disco/"
   status = 301
   force = true
 
 [[redirects]]
-  from = "/api/*"
-  to = "/.netlify/functions/:splat"
-  status = 200
+  from = "/hubble/"
+  to = "https://monospaced.com/archive/hubble/"
+  status = 301
+  force = true
 
 [[redirects]]
-  from = "/linklog/"
-  to = "/.netlify/functions/linklog-page"
-  status = 200
+  from = "/bt/"
+  to = "https://monospaced.com/archive/bt/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/refinitiv/"
+  to = "https://monospaced.com/archive/refinitiv/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/thomson-reuters/"
+  to = "https://monospaced.com/archive/thomson-reuters/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/social-360/"
+  to = "https://monospaced.com/archive/social-360/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/omron/"
+  to = "https://monospaced.com/archive/omron/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/compass-group/"
+  to = "https://monospaced.com/archive/compass-group/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/passionflix/"
+  to = "https://monospaced.com/archive/passionflix/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/traq/"
+  to = "https://monospaced.com/archive/traq/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/freeform/"
+  to = "https://monospaced.com/archive/freeform/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/just-eat/"
+  to = "https://monospaced.com/archive/just-eat/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/nhs/"
+  to = "https://monospaced.com/archive/nhs/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/find-my-past/"
+  to = "https://monospaced.com/archive/find-my-past/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/dow-jones/"
+  to = "https://monospaced.com/archive/dow-jones/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bilbary/"
+  to = "https://monospaced.com/archive/bilbary/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/genes-reunited/"
+  to = "https://monospaced.com/archive/genes-reunited/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bladud-flies/"
+  to = "https://monospaced.com/archive/bladud-flies/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/silu/"
+  to = "https://monospaced.com/archive/silu/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/stordis/"
+  to = "https://monospaced.com/archive/stordis/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/amberlight/"
+  to = "https://monospaced.com/archive/amberlight/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cadbury/"
+  to = "https://monospaced.com/archive/cadbury/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/lloyds/"
+  to = "https://monospaced.com/archive/lloyds/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ogilvy/"
+  to = "https://monospaced.com/archive/ogilvy/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sharp/"
+  to = "https://monospaced.com/archive/sharp/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/travelmatch/"
+  to = "https://monospaced.com/archive/travelmatch/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/walmart-labs/"
+  to = "https://monospaced.com/archive/walmart-labs/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/best-buy/"
+  to = "https://monospaced.com/archive/best-buy/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pepsi/"
+  to = "https://monospaced.com/archive/pepsi/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ask/"
+  to = "https://monospaced.com/archive/ask/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/financial-careers/"
+  to = "https://monospaced.com/archive/financial-careers/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/house-of-fraser/"
+  to = "https://monospaced.com/archive/house-of-fraser/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/usc/"
+  to = "https://monospaced.com/archive/usc/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/the-national-lottery/"
+  to = "https://monospaced.com/archive/the-national-lottery/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/age-concern/"
+  to = "https://monospaced.com/archive/age-concern/"
+  status = 301
   force = true
 
 [[redirects]]
   from = "/linklog"
-  to = "/linklog/"
+  to = "https://monospaced.com/links/"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/*"
-  query = { utm_source = ":utm_source", utm_medium = ":utm_medium", utm_campaign = ":utm_campaign", utm_term = ":utm_term", utm_content = ":utm_content" }
-  to = "/:splat"
+  from = "/linklog/*"
+  to = "https://monospaced.com/links/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/assets/*"
+  to = "https://monospaced.com/assets/archive/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/robots.txt"
+  to = "https://monospaced.com/robots.txt"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "https://monospaced.com/sitemap.xml"
   status = 301
   force = true
 
 [[redirects]]
   from = "/*"
-  to = "/404/"
-  status = 404
+  to = "https://monospaced.com/"
+  status = 301
+  force = true
 
 [[headers]]
   for = "/*"
