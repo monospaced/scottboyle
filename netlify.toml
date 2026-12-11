@@ -273,12 +273,6 @@
   force = true
 
 [[redirects]]
-  from = "/assets/*"
-  to = "https://monospaced.com/assets/archive/:splat"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/robots.txt"
   to = "https://monospaced.com/robots.txt"
   status = 301
