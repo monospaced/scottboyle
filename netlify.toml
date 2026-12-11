@@ -11,6 +11,8 @@
 # every domain on this Netlify site alike (scottboyle.uk, scottboyle.co.uk
 # and their www forms), each in one hop. The project rules follow
 # src/scripts/data.js: one per slug, to the same slug in the archive.
+# Monospaced and Hackney Showroom aren't in the archive: the homepage
+# features them, so they go there.
 
 [[redirects]]
   from = "/"
@@ -20,13 +22,13 @@
 
 [[redirects]]
   from = "/monospaced/"
-  to = "https://monospaced.com/archive/monospaced/"
+  to = "https://monospaced.com/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/hackney-showroom/"
-  to = "https://monospaced.com/archive/hackney-showroom/"
+  to = "https://monospaced.com/"
   status = 301
   force = true
 
